@@ -1,0 +1,3 @@
+Welcome to the SD2020UCRMCC wiki!
+
+(11/1/2020) - This project was started as placeholder for an application to help with a Senior design project for Electrical Engineering students from the University of California, Riverside. The scope of that project is to control via bluetooth a CAN-bus system, the functionality of which is undetermined at the time of this entry. Those students are David Wilson, Brittiney Sempasa, and Nathaniel Sicard.
